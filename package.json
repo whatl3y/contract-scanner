@@ -1,0 +1,17 @@
+{
+  "name": "contract-scanner",
+  "version": "1.0.0",
+  "description": "Scan EVM blocks for new contract deployments and analyze their bytecode",
+  "main": "src/scan.ts",
+  "scripts": {
+    "scan": "ts-node src/scan.ts"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
